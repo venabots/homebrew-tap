@@ -2,8 +2,8 @@ class Autoreview < Formula
   desc "Review your team's PRs and handle your own, from one terminal view"
   homepage "https://github.com/venabots/autoreview"
   # Rewritten by the repo's bump-tap workflow on every tag push.
-  url "https://github.com/venabots/autoreview/archive/refs/tags/v0.34.0.tar.gz"
-  sha256 "d75f435e160789ea27f42657f8e0c08df097de6730bf7d20c2ea856329d04386"
+  url "https://github.com/venabots/autoreview/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "09ef93f2f3d6a3c0774a6a32c4bbeecc0dff47554175dd8667db5615530a1e42"
   license "MIT"
   head "https://github.com/venabots/autoreview.git", branch: "main"
 
